@@ -3,3 +3,5 @@ This Is My First Devops Project
 Add onme another line to readme.md file 
 Learning Kubernetes
 Learning Docker
+learn Devops
+learn aws
