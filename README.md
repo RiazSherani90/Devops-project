@@ -5,3 +5,4 @@ Learning Kubernetes
 Learning Docker
 learn Devops
 learn aws
+learn python
